@@ -1,6 +1,4 @@
-** Bienvenidos/as a la wiki de ISO22-ISO2-BC4 **
-
-***
+**Bienvenidos/as a la wiki de ISO22-ISO2-BC4**
 
 #  Componentes del grupo
 
