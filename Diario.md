@@ -12,7 +12,7 @@ Por otro lado, quedan establecidos los casos de uso, así como los requisitos fu
 
 
 
-[Acta Nº1 de la reunión 1]
+[Acta Nº1 de la reunión 1](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/Actas-de-reuniones/_edit)
 
-(https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/Actas-de-reuniones#acta-n%C2%BA1)
+
 
