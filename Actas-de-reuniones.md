@@ -1,4 +1,7 @@
-# ACTA Nº1:
+# ACTA Nº1: 
+20/10/2022
+***
+
 
 En la reunión del 20/10/2022 hemos llevado a cabo las decisiones de: 
 
