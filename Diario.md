@@ -11,4 +11,5 @@ En esta reunión se han asignado los roles de los participantes en el proyecto p
 Por otro lado, quedan establecidos los casos de uso, así como los requisitos funcionales tanto del lado del cliente como del lado de servidor, de Pilgrimfy.
 
 
-[1ª ACTA de reunión](https://pruebasaluuclm.sharepoint.com/:w:/s/PracticaISO2/EfA33yDzG4VBli96b2KqXwkBrnmu0DkVbmZba7nqctff0A?e=rMJ4gC)
+[1ª ACTA de la reunión]
+(https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/Actas-de-reuniones#acta-n%C2%BA1)
