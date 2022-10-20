@@ -12,6 +12,6 @@ Por otro lado, quedan establecidos los casos de uso, así como los requisitos fu
 
 
 
-[Acta Nº1 de la reunión 1](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/luis_molina1_alu_uclm_es/Documents/ISO2_22/LABORATORIO%20ISO2/acta%20n%C2%BA1.docx?d=w87213b969af7403c99d6e71202f333b3&csf=1&web=1&e=vM925N)
+[Acta Nº1 de la reunión 1](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/luis_molina1_alu_uclm_es/EZY7IYf3mjxAmdbnEgLzM7MBLoJXEXxP6_AegA31swT1wA?e=biZ65V)
 
 
