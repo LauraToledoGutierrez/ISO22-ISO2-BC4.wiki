@@ -1,8 +1,8 @@
-Aquí encontramos la sección con las diferentes actas y reuniones que llevamos a cabo el equipo.
+Aquí encontraremos la sección con las diferentes actas y reuniones que llevamos a cabo el equipo.
 
-20/10/2022 
+## 20/10/2022 
 
-Reunión nº1
+### Reunión 1
 
 En esta reunión se han asignado los roles de los participantes en el proyecto por medio de una votación: 
    Secretario: Ángel Villafranca Iniesta. 
