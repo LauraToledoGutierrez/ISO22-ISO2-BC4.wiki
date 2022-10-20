@@ -1,5 +1,5 @@
 # ACTA Nº1 
-20/10/2022
+`20/10/2022`
 ***
 
 
@@ -20,23 +20,23 @@ En la reunión del 20/10/2022 hemos llevado a cabo las decisiones de:
 Desglose de la reunión -> [**Acta Nº1 de la reunión 1**](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/luis_molina1_alu_uclm_es/EZY7IYf3mjxAmdbnEgLzM7MBLoJXEXxP6_AegA31swT1wA?e=biZ65V)
 
 # ACTA Nº2
-27/10/2022
+`27/10/2022`
 ***
 
 
 
 # ACTA Nº3
-03/11/2022
+`03/11/2022`
 ***
 
 
 # ACTA Nº4
-10/11/2022
+`10/11/2022`
 ***
 
 
 
 
 # ACTA Nº5
-17/11/2022
+`17/11/2022`
 ***
