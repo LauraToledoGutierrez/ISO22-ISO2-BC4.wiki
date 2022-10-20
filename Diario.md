@@ -13,4 +13,4 @@ Por otro lado, quedan establecidos los casos de uso, así como los requisitos fu
 
 [1ª ACTA de la reunión]
 
-(https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/Actas-de-reuniones#acta-n%C2%BA1)
+[ACTA Nº1]((https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/Actas-de-reuniones#acta-n%C2%BA1))
