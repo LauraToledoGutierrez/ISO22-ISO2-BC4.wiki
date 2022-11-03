@@ -20,23 +20,42 @@ En la reunión del 20/10/2022 hemos llevado a cabo las decisiones de:
 Desglose de la reunión -> [**Acta Nº1 de la reunión 1**](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/luis_molina1_alu_uclm_es/EZY7IYf3mjxAmdbnEgLzM7MBLoJXEXxP6_AegA31swT1wA?e=biZ65V)
 
 # ACTA Nº2
-`27/10/2022`
+`03/11/2022`
 ***
 
+Hemos decidido retrasar la reunión del día 27/10 una semana debido a los día festivos que hemos tenido y no nos hemos podido reunir de manera presencial para abordar temas importante en el comienzo del proyecto.
+
+En la reunión del 03/11/2022 hemos llevado a cabo las decisiones de:
+
+> - Usar la herramienta del Visual Paradigm para modelar los diferentes aspectos a tener en cuenta del proyecto.
+> - Con la ayuda de la herramienta hemos vuelto a aclarar los requisitos del enunciado que nos proporciona el cliente para el desarrollo de la aplicación.
+> - Con los requisitos hemos desglosado en los casos de uso correspondientes.
+> - Hemos realizado una planificación de los casos de uso de nuestro proyecto, estimando un tiempo y coste de los mismos.
+> - Hemos dividido en parejas para trabajar en cada interacción y el reparto de trabajo mediante issues.
+> - Reparto de roles de cada miembro del equipo en el proyecto.
+
+A lo largo de esta semana antes de llegar a la próxima reunión quedaremos con el cliente para esperar la confirmación del proyecto.
+Para la próxima reunión dejamos la creación del proyecto tipo Maven con sus módulos correspondientes, para cada herramienta de la aplicación.
+
+En el reparto de roles se han decidido por votación los siguientes, donde cada miembro está de acuerdo y se encuentra cómodo en el área:
+
+* Pareja 1: Alejandro Victoria - Luis Molina --> Implementación (Programadores/as)
+* Pareja 2: Laura Toledo - Felipe Segovia --> Análisis y Diseño (Analistas, Diseñadores/as)
+* Pareja 3: Víctor Rivero - Ángel Villafranca --> Requisitos y Pruebas (Gestores/as, Testers)
 
 
 # ACTA Nº3
-`03/11/2022`
+`10/11/2022`
 ***
 
 
 # ACTA Nº4
-`10/11/2022`
+`17/11/2022`
 ***
 
 
 
 
 # ACTA Nº5
-`17/11/2022`
+`24/11/2022`
 ***
