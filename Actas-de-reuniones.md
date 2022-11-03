@@ -43,6 +43,8 @@ En el reparto de roles se han decidido por votación los siguientes, donde cada 
 * Pareja 2: Laura Toledo - Felipe Segovia --> Análisis y Diseño (Analistas, Diseñadores/as)
 * Pareja 3: Víctor Rivero - Ángel Villafranca --> Requisitos y Pruebas (Gestores/as, Testers)
 
+Desglose de la reunión -> [**Acta Nº2 de la reunión 2**](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/luis_molina1_alu_uclm_es/Documents/ISO2_22/LABORATORIO%20ISO2/acta%20n%C2%BA2.docx?d=w60d9329deef64fc29c7eeb690061d4eb&csf=1&web=1&e=WCCca9)
+
 
 # ACTA Nº3
 `10/11/2022`
