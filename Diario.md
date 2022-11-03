@@ -5,8 +5,8 @@ Aquí encontraremos la sección con las diferentes actas y reuniones que llevamo
 ### Reunión 1
 
 En esta reunión se han asignado los roles de los participantes en el proyecto por medio de una votación: 
-   Secretario: Ángel Villafranca Iniesta. 
-   Coordinadora: Laura Toledo Gutiérrez.
+   - Secretario: Ángel Villafranca Iniesta. 
+   - Coordinadora: Laura Toledo Gutiérrez.
 
 Por otro lado, quedan establecidos los casos de uso, así como los requisitos funcionales tanto del lado del cliente como del lado de servidor, de Pilgrimfy.
 
