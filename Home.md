@@ -1,4 +1,4 @@
-### **Bienvenidos/as a la wiki del grupo _ISO22-ISO2-BC04_**
+# Bienvenidos/as a la wiki del grupo ISO22-ISO2-BC04
 
    
  En esta Wiki podrás encontrar toda la documentación, aspectos, toma de decisiones, detalles, actas, diagramas, etc, del proyecto para la gestión de 
@@ -26,7 +26,7 @@ Información actualizada del progreso del equipo ordenada de forma cronológica.
 Todas las reuniones realizadas con correspondiente explicación y acta descargable.
 ***
 
-# PROCESO UNIFICADO DE DESARROLLO (PUD)
+# 🧬 PROCESO UNIFICADO DE DESARROLLO (PUD)
 
   1. _**Iteración 0 :**_ 
 
@@ -48,21 +48,21 @@ Todas las reuniones realizadas con correspondiente explicación y acta descargab
 
 ***
 
-# GESTIÓN DE LA CONFIGURACIÓN
+# 🔧 GESTIÓN DE LA CONFIGURACIÓN
 
 ***
 
-# AUTOEVALUACIÓN 
+# 💎 CALIDAD
 
 ***
 
-# CALIDAD
+# ⚙️ TESTING 
 
 ***
 
-# TESTING 
+# ✒️ AUTOEVALUACIÓN 
 
-
+***
 
 
 
