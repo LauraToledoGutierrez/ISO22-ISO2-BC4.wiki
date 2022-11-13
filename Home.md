@@ -19,11 +19,11 @@
 ***
 
 # [DIARIO](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/1.-Diario)
-
+Información actualizada del progreso del equipo ordenada de forma cronológica.
 ***
 
 # [ACTAS DE REUNIONES](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/3.-Actas-de-reuniones)
-
+Todas las reuniones realizadas con correspondiente explicación y acta descargable.
 ***
 
 # PROCESO UNIFICADO DE DESARROLLO (PUD)
