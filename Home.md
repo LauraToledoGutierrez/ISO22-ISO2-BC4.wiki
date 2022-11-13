@@ -1,9 +1,8 @@
 # Bienvenidos/as a la wiki del grupo ISO22-ISO2-BC04
 
    
- En esta Wiki podrás encontrar toda la documentación, aspectos, toma de decisiones, detalles, actas, diagramas, etc, del proyecto para la gestión de 
-  Soporte al Peregrino en el Camino de Santiago. También se utilizará un recurso compartido de One Drive para compartir más información entre los 
-  miembros del grupo y los profesores.
+ Aquí encontrarás toda la documentación, toma de decisiones, detalles, actas, análisis de requisitos, diagramas, etc, del proyecto para la _**gestión de soporte al Peregrino en el Camino de Santiago**_.<br>
+El uso de recursos compartidos ser realizará mediante [One Drive](https://pruebasaluuclm-my.sharepoint.com/), con ello compartiremos la información entre los miembros del grupo y los profesores.
 
 ***
 
@@ -34,7 +33,7 @@ Todas las reuniones realizadas con correspondiente explicación y acta descargab
 
   2. _**Iteración 1 :**_
 
-  > [CDU Nº1](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/5.2.-Iteraci%C3%B3n-1:--Caso-de-uso-N%C2%BA1)
+  > En proceso..
 
   3. _**Iteración 2 :**_
 
