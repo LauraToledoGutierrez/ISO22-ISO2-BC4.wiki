@@ -18,11 +18,11 @@
 
 ***
 
-# DIARIO
+# [DIARIO](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/1.-Diario)
 
 ***
 
-# ACTAS DE REUNIONES
+# [ACTAS DE REUNIONES](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/3.-Actas-de-reuniones)
 
 ***
 
