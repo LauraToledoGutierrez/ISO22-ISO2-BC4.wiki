@@ -51,7 +51,13 @@ Todas las reuniones realizadas con correspondiente explicación y acta descargab
 ***
 
 # 🔧 [GESTIÓN DE LA CONFIGURACIÓN](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/4.-Gesti%C3%B3n-de-la-configuraci%C3%B3n)
+[`Versionado`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/4.-Gesti%C3%B3n-de-la-configuraci%C3%B3n#versionado)&nbsp;&nbsp; explicando la semántica que será usada para el versionado. <br>
 
+[`Git Flow`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/4.-Gesti%C3%B3n-de-la-configuraci%C3%B3n#git-flow)&nbsp;&nbsp; que corresponde al esquema de la ramas usadas para el desarrollo de las distintas iteraciones. <br>
+
+[`Herramientas y tecnologías de uso`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/4.-Gesti%C3%B3n-de-la-configuraci%C3%B3n#herramientas-y-tecnolog%C3%ADas-de-uso)&nbsp;&nbsp; lenguaje usado para la codificación y especificación del Software usado para el desarrollo. <br>
+
+[`Arquitectura`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/4.-Gesti%C3%B3n-de-la-configuraci%C3%B3n#arquitectura)&nbsp;&nbsp; Especificando los distintos módulos y el modelo-vista-controlador. 
 ***
 
 # 💎 CALIDAD
