@@ -36,7 +36,7 @@ Todas las reuniones realizadas con correspondiente explicación y acta descargab
 
   2. _**Iteración 1 :**_
 
-  > [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=800&duration=2000&pause=1000&vCenter=true&width=435&lines=En+proceso)](https://git.io/typing-svg)
+  > [Realización Caso de Uso Nº1](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/5.2.-Iteraci%C3%B3n-1:--Caso-de-uso-N%C2%BA1)
 
   3. _**Iteración 2 :**_
 
