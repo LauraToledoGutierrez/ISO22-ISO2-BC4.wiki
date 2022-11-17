@@ -1,4 +1,4 @@
-# Bienvenidos/as a la wiki del grupo ISO22-ISO2-BC04
+# Bienvenidos/as a la wiki del grupo ISO22-ISO2-BC04 <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="24px" alt="hi">
 <br>
 <p align="center">
  <img src="https://www.motociclismo.es/uploads/s1/95/72/87/6/camino-santiago.jpeg" width="400" height="250"></p>
@@ -36,7 +36,7 @@ Todas las reuniones realizadas con correspondiente explicación y acta descargab
 
   2. _**Iteración 1 :**_
 
-  > En proceso..
+  > [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=800&duration=2000&pause=1000&vCenter=true&width=435&lines=En+proceso)](https://git.io/typing-svg)
 
   3. _**Iteración 2 :**_
 
