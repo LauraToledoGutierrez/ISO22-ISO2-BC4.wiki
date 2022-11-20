@@ -60,7 +60,7 @@ Todas las reuniones realizadas con correspondiente explicación y acta descargab
 [`Arquitectura`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/4.-Gesti%C3%B3n-de-la-configuraci%C3%B3n#arquitectura)&nbsp;&nbsp; Especificando los distintos módulos y el modelo-vista-controlador. 
 ***
 
-# 💎 CALIDAD
+# 💎 [CALIDAD DEL PRODUCTO Y PROCESOS SOFTWARE](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/6.-Calidad-del-Producto-y-Procesos-Software)
 
 ***
 
