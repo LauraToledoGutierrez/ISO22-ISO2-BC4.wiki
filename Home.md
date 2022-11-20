@@ -1,7 +1,8 @@
 # Bienvenidos/as a la wiki del grupo ISO22-ISO2-BC04 <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="24px" alt="hi">
 <br>
 <p align="center">
- <img src="https://www.motociclismo.es/uploads/s1/95/72/87/6/camino-santiago.jpeg" width="400" height="250"></p>
+ <img src="https://www.motociclismo.es/uploads/s1/95/72/87/6/camino-santiago.jpeg" width="400" height="250">
+</p>
 <br>
 
 La Wiki recoge toda documentación, análisis, diagramas, etc, del proyecto para la _**gestión de soporte al Peregrino en el Camino de Santiago**_.<br>
