@@ -49,7 +49,7 @@ Todas las reuniones realizadas con correspondiente explicación y acta descargab
 
   5. _**Iteración 4 :**_
 
-  > [Realización Caso de Uso Nº4]()
+  > [Realización Caso de Uso Nº4](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/5.5.-Iteraci%C3%B3n-4:-Caso-de-uso-N%C2%BA4)
 
   6. _**Iteración 5 :**_
 
