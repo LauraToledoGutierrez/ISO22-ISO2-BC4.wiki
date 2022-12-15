@@ -56,6 +56,7 @@ Todas las reuniones realizadas con correspondiente explicación y acta descargab
   > [Realización Caso de Uso Nº5](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/5.6.-Iteraci%C3%B3n-5:-Caso-de-uso-N%C2%BA5)
 
   7. _**Iteración FINAL :**_
+  > [Realización Caso de Uso Nº6](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/5.7.-Iteraci%C3%B3n-FINAL:-Caso-de-uso-N%C2%BA6)
 
 ***
 
