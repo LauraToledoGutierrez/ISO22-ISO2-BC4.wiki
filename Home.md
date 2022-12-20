@@ -16,7 +16,9 @@ El uso de recursos compartidos ser realizará mediante [One Drive](https://prueb
 
 🔹 Alejandro Victoria Valencia. <br>
 🔹 Felipe Segovia Friginal. <br>
-🔹 Luis Molina Muñoz-Torrero. <br>
+🔹 Luis Molina Muñoz-Torrero.&nbsp;&nbsp; <a title="Luis Molina Muñoz-Torrero" href="https://www.linkedin.com/in/luis-molina-mu%C3%B1oz-torrero-45829014a">
+  <img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">      
+ </a> 
 🔹 Víctor Rivero Gómez.
 
 ***
