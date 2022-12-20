@@ -59,7 +59,9 @@ Todas las reuniones realizadas con correspondiente explicación y acta descargab
   > [Realización Caso de Uso Nº6](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/5.7.-Iteraci%C3%B3n-FINAL:-Caso-de-uso-N%C2%BA6)
 
 ***
-
+# 🧨 [RECORRIDO DE ERRORES](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/8.-Recorrido-de-errores)
+  Se muestran por orden cronológico los errores que se han ido cometiendo y las soluciones a dichos errores.
+***
 # 🔧 [GESTIÓN DE LA CONFIGURACIÓN](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/4.-Gesti%C3%B3n-de-la-configuraci%C3%B3n)
 [`Versionado`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/4.-Gesti%C3%B3n-de-la-configuraci%C3%B3n#versionado)&nbsp;&nbsp; explicando la semántica que será usada para el versionado. <br>
 
