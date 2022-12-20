@@ -71,11 +71,14 @@ Todas las reuniones realizadas con correspondiente explicación y acta descargab
 ***
 
 # 💎 [CALIDAD DEL PRODUCTO Y PROCESOS SOFTWARE](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/6.-Calidad-del-Producto-y-Procesos-Software)
-[`Adecuación Funcional`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/6.-Calidad-del-Producto-y-Procesos-Software#adecuaci%C3%B3n-funcional)&nbsp;&nbsp;&nbsp; [`Usabilidad`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/6.-Calidad-del-Producto-y-Procesos-Software#usabilidad)&nbsp;&nbsp;&nbsp;[`Fiabilidad`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/6.-Calidad-del-Producto-y-Procesos-Software#fiabilidad)&nbsp;&nbsp;&nbsp;[`Seguridad`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/6.-Calidad-del-Producto-y-Procesos-Software#seguridad)&nbsp;&nbsp;&nbsp;[`Mantenibilidad`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/6.-Calidad-del-Producto-y-Procesos-Software#mantenibilidad)
+[`Adecuación Funcional`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/6.-Calidad-del-Producto-y-Procesos-Software#adecuaci%C3%B3n-funcional)&nbsp;&nbsp; [`Usabilidad`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/6.-Calidad-del-Producto-y-Procesos-Software#usabilidad)&nbsp;&nbsp;&nbsp;[`Fiabilidad`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/6.-Calidad-del-Producto-y-Procesos-Software#fiabilidad)&nbsp;&nbsp;&nbsp;[`Seguridad`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/6.-Calidad-del-Producto-y-Procesos-Software#seguridad)&nbsp;&nbsp;&nbsp;[`Mantenibilidad`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/6.-Calidad-del-Producto-y-Procesos-Software#mantenibilidad)
 
 ***
 
-# ⚙️ TESTING 
+# ⚙️ [TESTING](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/7.-Testing)
+[`Problema 1`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/7.-Testing#laura-y-luis-%EF%B8%8F-testing-problema-1)&nbsp;&nbsp;
+[`Problema 2`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/7.-Testing#laura-y-luis-%EF%B8%8F-testing-problema-2)&nbsp;&nbsp;
+[`Problema 3`](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/7.-Testing#laura-y-luis-%EF%B8%8F-testing-problema-3)
 
 ***
 
