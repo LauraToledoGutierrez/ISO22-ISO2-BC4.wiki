@@ -84,8 +84,8 @@ Todas las reuniones realizadas con correspondiente explicación y acta descargab
 
 ***
 
-# ✒️ AUTOEVALUACIÓN 
-
+# ✒️ [AUTOEVALUACIÓN](https://github.com/LauraToledoGutierrez/ISO22-ISO2-BC4/wiki/9.-Autoevaluaci%C3%B3n) 
+En esta sección se pueden ver las distintas opiniones de los miembros del equipo acerca del desarrollo del software y consejos para futuros estudiante de la asignatura.
 ***
 
 
